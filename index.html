@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Java Student Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-neutral-900 text-white">
+    <!-- NAVBAR -->
+    <nav
+      class="fixed top-0 left-0 w-full z-50 bg-neutral-900/80 backdrop-blur border-b border-neutral-800"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-xl font-bold tracking-wide">
+          <span class="text-yellow-400">Javac</span>
+        </h1>
+
+        <ul class="hidden md:flex gap-8 text-sm font-medium text-neutral-300">
+          <li><a href="#" class="hover:text-yellow-400 transition">Home</a></li>
+          <li>
+            <a href="#projects" class="hover:text-yellow-400 transition"
+              >Projects</a
+            >
+          </li>
+          <li>
+            <a href="#skills" class="hover:text-yellow-400 transition"
+              >Skills</a
+            >
+          </li>
+          <li>
+            <a href="#contact" class="hover:text-yellow-400 transition"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HERO (FULL SCREEN, BOLD) -->
+    <section class="min-h-screen flex items-center">
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center"
+      >
+        <div>
+          <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+            Java Developer<br />
+          </h1>
+          <p class="text-neutral-300 mb-8 text-lg">
+            I’m a computer science student learning Java, focusing on
+            problem-solving, object-oriented programming, and backend thinking.
+          </p>
+          <a
+            href="#projects"
+            class="inline-block bg-yellow-400 text-black px-8 py-4 rounded-lg font-semibold hover:bg-yellow-300 transition"
+          >
+            See My Work
+          </a>
+        </div>
+
+        <div class="bg-neutral-800 rounded-3xl p-10">
+          <ul class="space-y-4 text-neutral-200 text-lg">
+            <li>⚡ Java Fundamentals</li>
+            <li>⚡ OOP Concepts</li>
+            <li>⚡ Console Applications</li>
+            <li>⚡ Logical Problem Solving</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO AM I -->
+    <section class="bg-yellow-200 text-black py-24">
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+        <h2 class="text-4xl font-bold">Who am I?</h2>
+        <p class="text-lg leading-relaxed">
+          I am a Java-focused student who enjoys writing clean and
+          understandable code. Instead of jumping directly into frameworks, I am
+          strengthening my core concepts to build a solid foundation for backend
+          development.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS (BOLD GRID) -->
+    <section id="skills" class="py-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-4xl font-bold mb-12">What I’m Learning</h2>
+
+        <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+          <div class="bg-neutral-800 p-8 rounded-xl text-center font-semibold">
+            Core Java
+          </div>
+          <div class="bg-neutral-800 p-8 rounded-xl text-center font-semibold">
+            OOP
+          </div>
+          <div class="bg-neutral-800 p-8 rounded-xl text-center font-semibold">
+            Collections
+          </div>
+          <div class="bg-neutral-800 p-8 rounded-xl text-center font-semibold">
+            Exception Handling
+          </div>
+          <div class="bg-neutral-800 p-8 rounded-xl text-center font-semibold">
+            Basic JDBC
+          </div>
+          <div class="bg-neutral-800 p-8 rounded-xl text-center font-semibold">
+            DSA Basics
+          </div>
+          <div class="bg-neutral-800 p-8 rounded-xl text-center font-semibold">
+            Git & GitHub
+          </div>
+          <div class="bg-neutral-800 p-8 rounded-xl text-center font-semibold">
+            Problem Solving
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS (NOT BORING LIST) -->
+    <section id="projects" class="bg-neutral-800 py-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-4xl font-bold mb-16">Projects</h2>
+
+        <div class="space-y-12">
+          <div class="grid md:grid-cols-3 gap-6 items-center">
+            <h3 class="text-2xl font-bold">Student Management System</h3>
+            <p class="md:col-span-2 text-neutral-300">
+              Java console-based application to manage student records using
+              classes, objects, and collections with a focus on clean logic.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6 items-center">
+            <h3 class="text-2xl font-bold">Banking System</h3>
+            <p class="md:col-span-2 text-neutral-300">
+              Simulated banking application implementing deposit, withdrawal,
+              balance inquiry, and exception handling in Java.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6 items-center">
+            <h3 class="text-2xl font-bold">Personal Portfolio Website</h3>
+            <p class="md:col-span-2 text-neutral-300">
+              A bold personal portfolio built using HTML and Tailwind CSS to
+              present my learning journey and academic projects.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="py-24">
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+        <h2 class="text-4xl font-bold">Education</h2>
+        <div class="text-neutral-300 text-lg">
+          <p class="font-semibold text-white">
+            Bachelor of Computer Engineering
+          </p>
+          <p>Silver Oak University, Gujarat</p>
+          <p class="text-sm text-neutral-400">2023 – Present</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT (FULL SCREEN, STRONG END) -->
+    <section
+      id="contact"
+      class="py-48 bg-yellow-200 text-black flex items-center justify-center"
+    >
+      <div class="text-center px-6">
+        <h2 class="text-5xl font-extrabold mb-6">Let’s Connect</h2>
+        <p class="text-lg mb-4">
+          I’m open to internships and learning opportunities.
+        </p>
+        <p class="font-bold text-xl">📧 javac@example.com</p>
+      </div>
+    </section>
+
+    <footer class="bg-neutral-950 text-neutral-400 text-center py-6 text-sm">
+      © 2026 javac
+    </footer>
+  </body>
+</html>
